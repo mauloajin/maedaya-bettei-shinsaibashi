@@ -1,0 +1,44 @@
+{
+  "checkedAt": "2026-12-03",
+  "google": {
+    "verified": true,
+    "method": "Direct public Google Maps verification",
+    "csvName": "まえだ家別邸",
+    "weeklyHours": {
+      "日曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "月曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "火曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "水曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "木曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "金曜日の営業時間": "00:00-02:00, 17:00-24:00",
+      "土曜日の営業時間": "00:00-02:00, 17:00-24:00"
+    },
+    "checkedDate": "2026-12-03",
+    "source": "https://www.google.com/maps?cid=11593864527147801706"
+  },
+  "sources": [
+    "https://www.google.com/maps?cid=11593864527147801706",
+    "https://osaka-maedaya.com/sakanaya/",
+    "https://tabelog.com/osaka/A2701/A270201/27123458/"
+  ],
+  "photoSource": {
+    "folder": "15Wf10a-Nb7TlLgU-lzCS35FDHc7lW5UF",
+    "hero": {
+      "driveId": "1jDEUWyGdmD2SLjgfiwXUMcTdCIGAjZZs",
+      "title": "LINE_ALBUM_まえだ家 別邸_260810_70.jpg",
+      "width": 1050,
+      "height": 1400
+    },
+    "detail": {
+      "driveId": "1mktRvhMwgBMYtCgh8pFWUrQUco2X1YIb",
+      "title": "LINE_ALBUM_まえだ家 別邸_260810_9.jpg",
+      "width": 1280,
+      "height": 1280
+    }
+  },
+  "omissions": [
+    "席数24と内訳9+12が合わないため総数を省略。禁煙表記が分煙・店外灰皿で曖昧なので掲載しない。",
+    "Instagram URLはGoogle投稿・既存店舗資料由来。直接HTTPは環境DNS制限、Web経由もInstagram取得不可のためプロフィール本文は未検証。公開前の最終URL確認は親へ引き継ぎ。",
+    "通常営業時間はGoogle CSVを優先しJP・ENを統一。公式・予約媒体の差分は顧客向け本文に調査報告として掲載しない。"
+  ]
+}
